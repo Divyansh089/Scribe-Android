@@ -1746,7 +1746,7 @@ class KeyboardUIManager(
 
     companion object {
         /** The symbols offered when long-pressing the currency key. */
-        private const val CURRENCY_POPUP_SYMBOLS = "$€£¥₽¢"
+        private const val CURRENCY_POPUP_SYMBOLS = "$€£₹¥₩₽¢"
 
         /**
          * Returns the long-press symbols for the currency key, leaving out the symbol already on the key.
